@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.env
+venv/
+ENV/
+
+# Database
+*.db
+
+# Images (too large for git)
+orange_county/
+miami/
+los_angeles/
+palm_springs/
+nyc/
+washington_dc/
+newport_beach/
+laguna_beach/
+hamptons/
+west_palm_beach/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
